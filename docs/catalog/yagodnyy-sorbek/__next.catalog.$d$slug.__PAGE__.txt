@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[31006,["/hookah-experiment/_next/static/chunks/04zhw7y45sku5.js","/hookah-experiment/_next/static/chunks/0d3shmwh5_nmn.js","/hookah-experiment/_next/static/chunks/0imqfn~j0he9j.js","/hookah-experiment/_next/static/chunks/0q.7jdszh2fwz.js"],"ProductDetail"]
+3:I[97367,["/hookah-experiment/_next/static/chunks/04zhw7y45sku5.js","/hookah-experiment/_next/static/chunks/0d3shmwh5_nmn.js","/hookah-experiment/_next/static/chunks/0imqfn~j0he9j.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"item":{"id":"tobacco-3","slug":"yagodnyy-sorbek","name":"Ягодный сорбет","description":"Сладкий микс из лесных ягод с лёгким холодком. Клубника, малина и черника в идеальном сочетании.","price":600,"category":"tobaccos","image":"/images/tobacco-berry.jpg","images":["/images/tobacco-berry.jpg"],"inStock":true,"tags":["сладкий","хит"]}}],[["$","script","script-0",{"src":"/hookah-experiment/_next/static/chunks/0q.7jdszh2fwz.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"v6__26T9ZCi-S30xkFQtF"}
+5:null

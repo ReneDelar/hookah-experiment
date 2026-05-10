@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[31006,["/hookah-experiment/_next/static/chunks/04zhw7y45sku5.js","/hookah-experiment/_next/static/chunks/0d3shmwh5_nmn.js","/hookah-experiment/_next/static/chunks/0imqfn~j0he9j.js","/hookah-experiment/_next/static/chunks/0q.7jdszh2fwz.js"],"ProductDetail"]
+3:I[97367,["/hookah-experiment/_next/static/chunks/04zhw7y45sku5.js","/hookah-experiment/_next/static/chunks/0d3shmwh5_nmn.js","/hookah-experiment/_next/static/chunks/0imqfn~j0he9j.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"item":{"id":"tobacco-2","slug":"myatnyy-briz","name":"Мятный бриз","description":"Освежающая мята с нотами ментола. Идеален как самостоятельный вкус и в миксах. Даёт густой, охлаждающий дым.","price":500,"category":"tobaccos","image":"/images/tobacco-mint.jpg","images":["/images/tobacco-mint.jpg"],"inStock":true,"tags":["свежий"]}}],[["$","script","script-0",{"src":"/hookah-experiment/_next/static/chunks/0q.7jdszh2fwz.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"v6__26T9ZCi-S30xkFQtF"}
+5:null
