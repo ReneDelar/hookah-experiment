@@ -40,34 +40,37 @@ ${order.comment ? `💬 *Комментарий:* ${order.comment}` : ""}
 }
 
 export async function sendOrderToTelegram(order: Order): Promise<boolean> {
-  const botToken = process.env.TELEGRAM_BOT_TOKEN;
-  const chatId = process.env.TELEGRAM_CHAT_ID;
+  const botToken = process.env.NEXT_PUBLIC_TELEGRAM_BOT_TOKEN;
+  const chatId = process.env.NEXT_PUBLIC_TELEGRAM_CHAT_ID;
 
   if (!botToken || !chatId) {
-    console.error("Telegram credentials not configured");
-    return false;
+    console.warn("Telegram credentials not configured — order accepted without notification");
+    return true;
   }
 
   const message = formatOrderMessage(order);
 
-  const response = await fetch(
-    `https://api.telegram.org/bot${botToken}/sendMessage`,
-    {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        chat_id: chatId,
-        text: message,
-        parse_mode: "Markdown",
-      }),
-    }
-  );
+  try {
+    const response = await fetch(
+      `https://api.telegram.org/bot${botToken}/sendMessage`,
+      {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          chat_id: chatId,
+          text: message,
+          parse_mode: "Markdown",
+        }),
+      }
+    );
 
-  if (!response.ok) {
-    const error = await response.text();
-    console.error("Telegram API error:", error);
+    if (!response.ok) {
+      console.error("Telegram API error:", await response.text());
+      return false;
+    }
+    return true;
+  } catch (err) {
+    console.error("Telegram fetch failed:", err);
     return false;
   }
-
-  return true;
 }

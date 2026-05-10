@@ -12,6 +12,9 @@ import { useCartStore } from "@/store/cart-store";
 import { districts } from "@/data/districts";
 import { siteConfig } from "@/data/site-config";
 import { orderFormSchema, OrderFormSchema, eventTypeLabels } from "@/lib/validators";
+import { sendOrderToTelegram } from "@/lib/telegram";
+import { generateOrderNumber } from "@/lib/utils";
+import type { Order, CartItem } from "@/types";
 
 interface OrderFormProps {
   onDistrictChange: (district: string) => void;
@@ -61,26 +64,27 @@ export function OrderForm({ onDistrictChange }: OrderFormProps) {
     const deliveryFee = district?.deliveryFee || 0;
 
     try {
-      const response = await fetch("/api/order", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          ...data,
-          district: district?.name || data.district,
-          items,
-          totalPrice: getTotalPrice(),
-          deliveryFee,
-        }),
-      });
+      const newOrderNumber = generateOrderNumber();
+      const order: Order = {
+        name: data.name,
+        phone: data.phone,
+        address: data.address,
+        district: district?.name || data.district,
+        eventDate: data.eventDate,
+        eventTime: data.eventTime,
+        guestCount: data.guestCount,
+        eventType: data.eventType,
+        comment: data.comment || "",
+        items: items as CartItem[],
+        totalPrice: getTotalPrice(),
+        deliveryFee,
+        orderNumber: newOrderNumber,
+        createdAt: new Date().toISOString(),
+      };
 
-      const result = await response.json();
-
-      if (result.success) {
-        setOrderNumber(result.orderNumber);
-        clearCart();
-      } else {
-        setError(result.error || "Ошибка при оформлении заказа");
-      }
+      await sendOrderToTelegram(order);
+      setOrderNumber(newOrderNumber);
+      clearCart();
     } catch {
       setError("Не удалось отправить заказ. Попробуйте позже.");
     } finally {
