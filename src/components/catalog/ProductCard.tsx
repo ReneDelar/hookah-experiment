@@ -43,16 +43,15 @@ export function ProductCard({ item }: ProductCardProps) {
         href={`/catalog/${item.slug}`}
         className="group block rounded-2xl border border-border bg-bg-secondary overflow-hidden hover:border-accent/30 transition-all duration-300"
       >
-        {/* Image placeholder */}
-        <div className="relative aspect-[4/3] bg-bg-tertiary flex items-center justify-center overflow-hidden">
-          <div className="text-center p-4">
-            <div className="text-4xl mb-2 opacity-20">
-              {isPackage ? "📦" : item.category === "hookahs" ? "💨" : item.category === "tobaccos" ? "🍃" : "⚙️"}
-            </div>
-            <p className="text-xs text-text-muted">{item.name}</p>
-          </div>
+        <div className="relative aspect-[4/3] bg-bg-tertiary overflow-hidden">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={item.image}
+            alt={item.name}
+            loading="lazy"
+            className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+          />
 
-          {/* Tags */}
           {item.tags.length > 0 && (
             <div className="absolute top-3 left-3 flex gap-1.5">
               {item.tags.slice(0, 2).map((tag) => (

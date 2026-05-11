@@ -15,11 +15,14 @@ export function CartItem({ item }: CartItemProps) {
 
   return (
     <div className="flex gap-4 p-4 rounded-xl bg-bg-secondary border border-border">
-      {/* Image placeholder */}
-      <div className="w-20 h-20 shrink-0 rounded-lg bg-bg-tertiary flex items-center justify-center">
-        <span className="text-2xl opacity-20">
-          {item.type === "package" ? "📦" : "💨"}
-        </span>
+      <div className="w-20 h-20 shrink-0 rounded-lg bg-bg-tertiary overflow-hidden">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src={item.image}
+          alt={item.name}
+          loading="lazy"
+          className="h-full w-full object-cover"
+        />
       </div>
 
       {/* Info */}

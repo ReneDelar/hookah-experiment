@@ -12,8 +12,8 @@ export const packages: CateringPackage[] = [
     minGuests: 5,
     maxGuests: 15,
     category: "packages",
-    image: "/images/pkg-standard.jpg",
-    images: ["/images/pkg-standard.jpg"],
+    image: "/images/pkg-standard.svg",
+    images: ["/images/pkg-standard.svg"],
     inStock: true,
     tags: ["популярное"],
     includes: [
@@ -41,8 +41,8 @@ export const packages: CateringPackage[] = [
     minGuests: 10,
     maxGuests: 30,
     category: "packages",
-    image: "/images/pkg-premium.jpg",
-    images: ["/images/pkg-premium.jpg"],
+    image: "/images/pkg-premium.svg",
+    images: ["/images/pkg-premium.svg"],
     inStock: true,
     tags: ["хит", "премиум"],
     includes: [
@@ -71,8 +71,8 @@ export const packages: CateringPackage[] = [
     minGuests: 20,
     maxGuests: 60,
     category: "packages",
-    image: "/images/pkg-vip.jpg",
-    images: ["/images/pkg-vip.jpg"],
+    image: "/images/pkg-vip.svg",
+    images: ["/images/pkg-vip.svg"],
     inStock: true,
     tags: ["эксклюзив", "VIP"],
     includes: [

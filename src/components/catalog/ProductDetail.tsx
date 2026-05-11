@@ -50,14 +50,13 @@ export function ProductDetail({ item }: ProductDetailProps) {
         </Link>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10">
-          {/* Image */}
-          <div className="aspect-square rounded-2xl bg-bg-secondary border border-border overflow-hidden flex items-center justify-center">
-            <div className="text-center p-8">
-              <div className="text-6xl mb-4 opacity-20">
-                {pkg ? "📦" : item.category === "hookahs" ? "💨" : item.category === "tobaccos" ? "🍃" : "⚙️"}
-              </div>
-              <p className="text-text-muted text-sm">{item.name}</p>
-            </div>
+          <div className="aspect-square rounded-2xl bg-bg-secondary border border-border overflow-hidden">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={item.image}
+              alt={item.name}
+              className="h-full w-full object-cover"
+            />
           </div>
 
           {/* Details */}

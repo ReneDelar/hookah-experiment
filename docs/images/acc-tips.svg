@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Мундштуки одноразовые">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="75%">
+      <stop offset="0%" stop-color="#1a1408"/>
+      <stop offset="100%" stop-color="#0c0a06"/>
+    </radialGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f1c84a"/>
+      <stop offset="100%" stop-color="#d4af37"/>
+    </linearGradient>
+    <filter id="g" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="400" cy="320" r="200" fill="#d4af37" fill-opacity="0.07" filter="url(#g)"/>
+  <g color="#d4af37">
+<g stroke="currentColor" stroke-width="5" fill="currentColor" fill-opacity="0.10" stroke-linejoin="round">
+  <path d="M340 200 L380 200 L370 460 L350 460 Z"/>
+  <path d="M400 180 L440 180 L430 480 L410 480 Z"/>
+  <path d="M460 220 L500 220 L490 450 L470 450 Z"/>
+</g></g>
+  <g color="#f1c84a">
+<g fill="currentColor" fill-opacity="0.7">
+  <circle cx="180" cy="180" r="3"/>
+  <circle cx="620" cy="220" r="2"/>
+  <circle cx="120" cy="380" r="2"/>
+  <circle cx="680" cy="440" r="3"/>
+  <circle cx="220" cy="520" r="2"/>
+  <circle cx="580" cy="540" r="2"/>
+</g></g>
+  
+  <text x="400" y="555" fill="url(#ac)" font-family="ui-sans-serif, system-ui, sans-serif" font-size="32" font-weight="700" text-anchor="middle" letter-spacing="0.5">Мундштуки одноразовые</text>
+  <text x="400" y="582" fill="#8a8579" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" text-anchor="middle" letter-spacing="1">Гигиенично для каждого гостя</text>
+</svg>

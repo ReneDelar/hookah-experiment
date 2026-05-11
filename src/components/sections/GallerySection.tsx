@@ -24,12 +24,15 @@ export function GallerySection() {
               <div
                 className={`${
                   index === 0 ? "aspect-square" : "aspect-[4/3]"
-                } flex items-center justify-center bg-bg-tertiary`}
+                } bg-bg-tertiary overflow-hidden`}
               >
-                <div className="text-center p-4">
-                  <div className="text-4xl mb-2 opacity-20">📸</div>
-                  <p className="text-xs text-text-muted">{image.alt}</p>
-                </div>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={image.src}
+                  alt={image.alt}
+                  loading="lazy"
+                  className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                />
               </div>
 
               {/* Overlay */}
